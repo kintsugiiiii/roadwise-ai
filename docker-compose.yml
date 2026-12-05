@@ -1,0 +1,34 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: roadwise
+      POSTGRES_USER: roadwise
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+    volumes:
+      - roadwise-postgres:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U roadwise -d roadwise"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://roadwise:${POSTGRES_PASSWORD:-change-me}@postgres:5432/roadwise
+      ROADWISE_CORS_ORIGINS: http://localhost:3000
+      ROADWISE_AUTH_REQUIRED: "true"
+      # Local default keeps `./scripts/dev.sh` one-command. Override this in production.
+      ROADWISE_JWT_SECRET: ${ROADWISE_JWT_SECRET:-local-only-change-this-secret-32chars}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:4000:4000"
+
+volumes:
+  roadwise-postgres:

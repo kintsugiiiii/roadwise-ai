@@ -1,0 +1,9 @@
+{
+  "name": "roadwise-ai",
+  "private": true,
+  "scripts": {
+    "dev": "bash ./scripts/dev.sh",
+    "build": "bun run --cwd frontend build",
+    "lint": "bun run --cwd frontend lint"
+  }
+}

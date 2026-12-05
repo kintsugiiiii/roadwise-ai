@@ -1,0 +1,26 @@
+.DS_Store
+**/.DS_Store
+frontend/node_modules
+frontend/dist/
+*.log
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.agent-config.json
+
+# Generated builds, exports, and local backups
+/production-build/
+/standalone-html/
+/output/
+/backups/
+.agent-config.json
+*.dump
+*.sqlite
+*.sqlite3

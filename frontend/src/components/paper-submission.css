@@ -1,0 +1,53 @@
+.paper-calls-toolbar {
+  background: #e9edf4;
+}
+
+.paper-calls-table thead {
+  background: #e3e9f2;
+}
+
+.paper-calls-table tbody tr:nth-child(odd) {
+  background: #f0f3f8;
+}
+
+.paper-calls-table tbody tr:nth-child(even) {
+  background: #e9eef5;
+}
+
+.paper-calls-table tbody tr:hover {
+  background: #e1eaf8;
+}
+
+.paper-calls-table a {
+  color: #28569d;
+}
+
+.paper-calls-topic {
+  background: #e4d3f4;
+  border-color: #cdb5e4;
+  color: #5f4377;
+}
+
+.paper-calls-topic[data-tone='mint'] {
+  background: #c3edcb;
+  border-color: #9bd3a6;
+  color: #255331;
+}
+
+.paper-calls-topic[data-tone='coral'] {
+  background: #f8ccc6;
+  border-color: #e9aca6;
+  color: #753b36;
+}
+
+.paper-calls-topic[data-tone='yellow'] {
+  background: #f8ecb3;
+  border-color: #e4d18b;
+  color: #68551e;
+}
+
+.paper-calls-topic[data-tone='blue'] {
+  background: #dce9f8;
+  border-color: #c4d6ec;
+  color: #244e80;
+}
