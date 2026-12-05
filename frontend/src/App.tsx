@@ -882,7 +882,7 @@ export default function App() {
               <img src={roadwiseLogo} alt="Roadwise" className="w-8 h-8 object-contain" />
               <div className="flex items-center gap-2">
                 <a
-                  href="https://github.com/kintsugiiiii/roadwise-ai-v1"
+                  href="https://github.com/kintsugiiiii/roadwise-ai"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="打开 Roadwise GitHub"

@@ -15,8 +15,8 @@ Roadwise is a local project assistant and discovery workspace. Bring a project b
 Install [Git](https://git-scm.com/), [Bun](https://bun.sh/), [Node.js](https://nodejs.org/) 22 or later, [Python 3.12](https://www.python.org/downloads/), and Docker with Compose v2. Docker Desktop includes Compose. Start Docker before running these commands. On Windows, run the commands in WSL2 with Docker integration enabled.
 
 ```bash
-git clone https://github.com/kintsugiiiii/roadwise-ai-v1.git
-cd roadwise-ai-v1
+git clone https://github.com/kintsugiiiii/roadwise-ai.git
+cd roadwise-ai
 bun run dev
 ```
 
